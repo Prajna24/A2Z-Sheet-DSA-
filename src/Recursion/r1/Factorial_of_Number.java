@@ -1,4 +1,4 @@
-package Recursion;
+package Recursion.r1;
 
 public class Factorial_of_Number {
     public int factorial(int n){

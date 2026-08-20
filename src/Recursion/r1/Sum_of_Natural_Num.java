@@ -1,4 +1,4 @@
-package Recursion;
+package Recursion.r1;
 
 public class Sum_of_Natural_Num {
     public int SumofNum(int n){

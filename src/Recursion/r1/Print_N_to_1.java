@@ -1,4 +1,4 @@
-package Recursion;
+package Recursion.r1;
 
 public class Print_N_to_1 {
     public void PrintNum(int n){
